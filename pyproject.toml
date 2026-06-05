@@ -1,0 +1,19 @@
+[project]
+name = "orchex-sdk"
+version = "0.0.1"
+description = "Official Python SDK for OrcheX"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "OrcheX", email = "ops@ainobi.co.jp" }
+]
+keywords = ["orchex", "ai", "agents", "workflow", "governance", "sdk"]
+
+[project.urls]
+Homepage = "https://orchex.ai"
+Repository = "https://github.com/ainobi/orchex-python-sdk"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
